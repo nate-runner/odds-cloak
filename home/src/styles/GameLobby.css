@@ -1,0 +1,109 @@
+.lobby-panel .panel-header {
+  align-items: center;
+}
+
+.game-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.game-card {
+  border-radius: 18px;
+  padding: 1.25rem;
+  border: 1px solid rgba(118, 130, 150, 0.2);
+  background: rgba(255, 255, 255, 0.9);
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.game-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(30, 41, 59, 0.08);
+  border-color: rgba(214, 95, 68, 0.4);
+}
+
+.game-card.active {
+  border-color: #d65f44;
+  box-shadow: 0 14px 28px rgba(214, 95, 68, 0.18);
+}
+
+.game-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.game-id {
+  font-weight: 600;
+  margin: 0;
+  color: #1c2530;
+}
+
+.game-round {
+  margin: 0.35rem 0 0;
+  color: #7b8794;
+  font-size: 0.85rem;
+}
+
+.status-tag {
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.tag-open {
+  background: rgba(87, 133, 255, 0.15);
+  color: #3755c5;
+}
+
+.tag-ready {
+  background: rgba(241, 159, 94, 0.2);
+  color: #9a4c12;
+}
+
+.tag-live {
+  background: rgba(66, 189, 131, 0.2);
+  color: #1f7a4a;
+}
+
+.game-card-body {
+  margin-top: 1rem;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.game-label {
+  margin: 0;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #8a96a7;
+}
+
+.game-value {
+  margin: 0.35rem 0 0;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  color: #283241;
+  font-weight: 500;
+}
+
+.you-tag {
+  background: rgba(214, 95, 68, 0.15);
+  color: #b14931;
+  font-size: 0.7rem;
+  padding: 0.15rem 0.45rem;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.game-card-actions {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: flex-end;
+}

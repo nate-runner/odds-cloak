@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'Space Grotesk', 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #1c2530;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, rgba(240, 231, 221, 0.9), transparent 55%),
+    radial-gradient(circle at 80% 20%, rgba(210, 224, 236, 0.7), transparent 45%),
+    linear-gradient(180deg, #f8f1e9 0%, #f5f7fb 55%, #edf1f6 100%);
+  color: inherit;
+  overflow-x: hidden;
+}
+
+body::before,
+body::after {
+  content: '';
+  position: fixed;
+  width: 360px;
+  height: 360px;
+  border-radius: 50%;
+  z-index: -1;
+  filter: blur(0);
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+body::before {
+  background: #f1c59a;
+  top: -120px;
+  right: -80px;
+}
+
+body::after {
+  background: #a7c2dd;
+  bottom: -140px;
+  left: -100px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input {
+  font-family: inherit;
+}
